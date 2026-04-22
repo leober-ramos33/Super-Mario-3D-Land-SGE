@@ -1,0 +1,144 @@
+body {
+    background-color: #f0f0f0;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    font-size: 13px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.window {
+    background-color: #d4d0c8;
+    border: 2px solid;
+    border-color: #ffffff #808080 #808080 #ffffff;
+    width: 440px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+}
+
+.title-bar {
+    background: linear-gradient(to right, #000080, #1084d0);
+    color: white;
+    padding: 3px 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+}
+
+.title-bar .controls button {
+    width: 16px;
+    height: 14px;
+    font-size: 9px;
+    padding: 0;
+    margin-left: 2px;
+    background-color: #d4d0c8;
+    border: 1px solid;
+    border-color: #ffffff #808080 #808080 #ffffff;
+    cursor: default;
+}
+
+.content {
+    padding: 10px;
+}
+
+.main-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 194px;
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 4px;
+    background-color: #d4d0c8;
+    border: 1px solid;
+    border-color: #ffffff #808080 #808080 #ffffff;
+    cursor: pointer;
+}
+
+button:active {
+    border-color: #808080 #ffffff #ffffff #808080;
+}
+
+.save-files-container {
+    display: grid;
+    grid-template-columns: 194px 194px;
+    gap: 10px;
+}
+
+.save-file-group {
+    border: 1px solid #808080;
+    padding: 10px;
+    position: relative;
+    margin-top: 10px;
+}
+
+.group-title {
+    position: absolute;
+    top: -10px;
+    left: 10px;
+    background-color: #d4d0c8;
+    padding: 0 5px;
+}
+
+.group-content {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.stats-row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.stat-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.icon {
+    width: 25px;
+    height: 25px;
+}
+
+input[type="number"] {
+    width: 55px;
+    height: 20px;
+    border: 1px solid #808080;
+}
+
+.select-row {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 2px;
+}
+
+.select-row label {
+    flex: 1;
+    white-space: nowrap;
+}
+
+select {
+    width: 110px;
+    height: 21px;
+    font-size: 11px;
+}
+
+.checkbox-row {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 5px;
+}
+
+/* Specific layout adjustments for the "Open/Save" being on top-left */
+#group1 { grid-column: 2; grid-row: 1; }
+#group2 { grid-column: 1; grid-row: 2; }
+#group3 { grid-column: 2; grid-row: 2; }
+.main-buttons { grid-column: 1; grid-row: 1; }

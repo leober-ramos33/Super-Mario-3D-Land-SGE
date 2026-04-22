@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Mario 3D Land SGE v2b</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="window">
+        <div class="title-bar">
+            <div class="title">Super Mario 3D Land SGE v2b</div>
+            <div class="controls">
+                <button class="minimize">_</button>
+                <button class="maximize">□</button>
+                <button class="close">×</button>
+            </div>
+        </div>
+        <div class="content">
+            <div class="main-buttons">
+                <input type="file" id="fileInput" style="display: none;">
+                <button id="btnOpen">open GameData</button>
+                <button id="btnSave">save GameData</button>
+            </div>
+
+            <div class="save-files-container">
+                <!-- Save File 1 -->
+                <div class="save-file-group" id="group1">
+                    <div class="group-title">Save File 1</div>
+                    <div class="group-content">
+                        <div class="stats-row">
+                            <div class="stat-item">
+                                <img src="resources/nsmb2_lives.png" alt="Lives" class="icon">
+                                <input type="number" id="box_file1_lives" min="0" max="9999">
+                            </div>
+                            <div class="stat-item">
+                                <img src="resources/nsmb2_starcoin.png" alt="Coins" class="icon">
+                                <input type="number" id="box_file1_coins" min="0" max="999">
+                            </div>
+                        </div>
+                        <div class="select-row">
+                            <label for="p1_start_as">start as -></label>
+                            <select id="p1_start_as">
+                                <option value="0">Big Mario</option>
+                                <option value="1">Small Mario</option>
+                                <option value="2">Fire Mario</option>
+                                <option value="3">Tanooki Mario</option>
+                                <option value="4">Boomerang Mario</option>
+                                <option value="5">Statue Mario</option>
+                            </select>
+                        </div>
+                        <div class="select-row">
+                            <label for="p1_itembox">itembox -></label>
+                            <select id="p1_itembox">
+                                <option value="0">Nothing</option>
+                                <option value="1">Mushroom</option>
+                                <option value="2">Fire Flower</option>
+                                <option value="3">Tanooki Leaf</option>
+                                <option value="4">Statue Leaf</option>
+                                <option value="5">Boomerang Flower</option>
+                            </select>
+                        </div>
+                        <div class="checkbox-row">
+                            <label for="unlock_worlds_s1">Unlock All Worlds</label>
+                            <input type="checkbox" id="unlock_worlds_s1">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Save File 2 -->
+                <div class="save-file-group" id="group2">
+                    <div class="group-title">Save File 2</div>
+                    <div class="group-content">
+                        <div class="stats-row">
+                            <div class="stat-item">
+                                <img src="resources/nsmb2_lives.png" alt="Lives" class="icon">
+                                <input type="number" id="box_file2_lives" min="0" max="9999">
+                            </div>
+                            <div class="stat-item">
+                                <img src="resources/nsmb2_starcoin.png" alt="Coins" class="icon">
+                                <input type="number" id="box_file2_coins" min="0" max="999">
+                            </div>
+                        </div>
+                        <div class="select-row">
+                            <label for="p2_start_as">start as -></label>
+                            <select id="p2_start_as">
+                                <option value="0">Big Mario</option>
+                                <option value="1">Small Mario</option>
+                                <option value="2">Fire Mario</option>
+                                <option value="3">Tanooki Mario</option>
+                                <option value="4">Boomerang Mario</option>
+                                <option value="5">Statue Mario</option>
+                            </select>
+                        </div>
+                        <div class="select-row">
+                            <label for="p2_itembox">itembox -></label>
+                            <select id="p2_itembox">
+                                <option value="0">Nothing</option>
+                                <option value="1">Mushroom</option>
+                                <option value="2">Fire Flower</option>
+                                <option value="3">Tanooki Leaf</option>
+                                <option value="4">Statue Leaf</option>
+                                <option value="5">Boomerang Flower</option>
+                            </select>
+                        </div>
+                        <div class="checkbox-row">
+                            <label for="unlock_worlds_s2">Unlock All Worlds</label>
+                            <input type="checkbox" id="unlock_worlds_s2">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Save File 3 -->
+                <div class="save-file-group" id="group3">
+                    <div class="group-title">Save File 3</div>
+                    <div class="group-content">
+                        <div class="stats-row">
+                            <div class="stat-item">
+                                <img src="resources/nsmb2_lives.png" alt="Lives" class="icon">
+                                <input type="number" id="box_file3_lives" min="0" max="9999">
+                            </div>
+                            <div class="stat-item">
+                                <img src="resources/nsmb2_starcoin.png" alt="Coins" class="icon">
+                                <input type="number" id="box_file3_coins" min="0" max="999">
+                            </div>
+                        </div>
+                        <div class="select-row">
+                            <label for="p3_start_as">start as -></label>
+                            <select id="p3_start_as">
+                                <option value="0">Big Mario</option>
+                                <option value="1">Small Mario</option>
+                                <option value="2">Fire Mario</option>
+                                <option value="3">Tanooki Mario</option>
+                                <option value="4">Boomerang Mario</option>
+                                <option value="5">Statue Mario</option>
+                            </select>
+                        </div>
+                        <div class="select-row">
+                            <label for="p3_itembox">itembox -></label>
+                            <select id="p3_itembox">
+                                <option value="0">Nothing</option>
+                                <option value="1">Mushroom</option>
+                                <option value="2">Fire Flower</option>
+                                <option value="3">Tanooki Leaf</option>
+                                <option value="4">Statue Leaf</option>
+                                <option value="5">Boomerang Flower</option>
+                            </select>
+                        </div>
+                        <div class="checkbox-row">
+                            <label for="unlock_worlds_s3">Unlock All Worlds</label>
+                            <input type="checkbox" id="unlock_worlds_s3">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
